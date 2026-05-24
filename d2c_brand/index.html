@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ness & Co. Homestead - Premium organic nutrition, wellness subscriptions, and care kits for backyard flocks and country soil. Spun out of Warrnambool's trusted Bade Ness Rural.">
+  <meta name="keywords" content="backyard chickens, chicken feed subscription, organic chicken food, nesting herbs, soil health, warrnambool, bade ness rural, crt victoria">
+  <title>Ness & Co. Homestead | Premium Backyard Flock & Soil Wellness</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Dynamic Drawer Backdrop -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Glassmorphic Header -->
+  <header id="mainHeader">
+    <div class="container nav-container">
+      <a href="#" class="logo" style="text-decoration: none;">
+        <h1>NESS & CO.</h1>
+        <span>HOMESTEAD</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#catalog">Flagship Care</a></li>
+          <li><a href="#builder">Custom flock Box</a></li>
+          <li><a href="#heritage">Our Heritage</a></li>
+          <li>
+            <div class="cart-icon-container" id="cartTrigger">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+              <span>Cart</span>
+              <div class="cart-count" id="cartCount">0</div>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Immersive Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tag">Direct from Warrnambool</span>
+        <h2>Premium Care for Your Backyard Sanctuary</h2>
+        <p>Expertly curated, high-end organic nutrition, botanical wellness, and microbial soil elixirs shipped directly to your gate. Spun out of South West Victoria's historic agriculture, crafted for the modern homestead.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+          <a href="#builder" class="btn">Configure Flock Box</a>
+          <a href="#catalog" class="btn btn-secondary">Explore Flagship Care</a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Organic & Sourced Locally</p>
+          </div>
+          <div class="stat-item">
+            <h3>416k+</h3>
+            <p>Aussie Chicken Guardians</p>
+          </div>
+          <div class="stat-item">
+            <h3>CRT</h3>
+            <p>Trusted Farm Heritage</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flagship Care Products Section -->
+  <section class="section" id="catalog">
+    <div class="container text-center">
+      <span class="section-subtitle">Curated Wellness Essentials</span>
+      <h2 class="section-title">The Flagship Homestead Lineup</h2>
+      <p class="section-desc">Hand-packaged elixirs and organic nutrition crafted from premium grains and medicinal herbs to nourish your flock and soil.</p>
+      
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-image-container">
+            <img src="assets/gourmet_hen_box.png" alt="Ness & Co. Gourmet Hen Box" class="product-image">
+            <span class="product-tag">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">The Gourmet Hen Box</h3>
+            <p class="product-description">A luxurious monthly subscription box filled with organic soy-free feeds, dried black soldier fly larvae, premium crushed shells, and fresh nesting herbs.</p>
+            <div class="product-meta">
+              <span class="product-price">$45.00</span>
+              <button class="btn-card" onclick="app.addToCart('gourmet-hen', 'The Gourmet Hen Box', 45.00, 'assets/gourmet_hen_box.png')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-image-container">
+            <img src="assets/nesting_wellness.png" alt="Ness & Co. Nesting Wellness Blend" class="product-image">
+            <span class="product-tag">Heritage Blend</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Nesting Wellness Blend</h3>
+            <p class="product-description">An elegant botanical blend of dried lavender flowers, organic calendula/marigold petals, peppermint, and rosebuds to soothe your laying hens and repel coop pests.</p>
+            <div class="product-meta">
+              <span class="product-price">$29.00</span>
+              <button class="btn-card" onclick="app.addToCart('nesting-wellness', 'Nesting Wellness Blend', 29.00, 'assets/nesting_wellness.png')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-image-container">
+            <img src="assets/soil_reviver.png" alt="Ness & Co. Soil & Seed Reviver Kit" class="product-image">
+            <span class="product-tag">Eco-Luxe</span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Soil & Seed Reviver Kit</h3>
+            <p class="product-description">An amber glass spray elixir of microbial soil nutrients, high-potency Otway liquid kelp, and a premium linen pouch of organic native heirloom garden seeds.</p>
+            <div class="product-meta">
+              <span class="product-price">$34.00</span>
+              <button class="btn-card" onclick="app.addToCart('soil-reviver', 'Soil & Seed Reviver Kit', 34.00, 'assets/soil_reviver.png')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Custom Builder Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="builder-section" id="builder">
+        <div class="builder-grid">
+          
+          <!-- Column 1: Configurator Controls -->
+          <div class="builder-controls">
+            <h2>Flock Customizer</h2>
+            <div class="subtitle">Design your flock's bespoke nutritional care plan</div>
+            
+            <!-- Step 1: Range Slider -->
+            <div class="control-group">
+              <span class="control-label">Step 1: Flock Size</span>
+              <div class="range-slider-container">
+                <input type="range" min="2" max="25" value="6" class="range-slider" id="flockSlider">
+              </div>
+              <div class="flock-counter">
+                <span>Flock Size: <strong id="flockCountDisplay" class="text-gold">6 Hens</strong></span>
+                <span>Requirement: <strong id="feedRequiredDisplay" class="text-gold">4.2 kg / month</strong></span>
+              </div>
+            </div>
+            
+            <!-- Step 2: Cards Selection -->
+            <div class="control-group">
+              <span class="control-label">Step 2: Grain Base Premium</span>
+              <div class="card-selectors">
+                <div class="card-option active" data-grain="soy-free" data-price="0.00">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                  <span>Whole Organic</span>
+                  <small style="opacity: 0.7; font-size: 0.75rem;">Included</small>
+                </div>
+                <div class="card-option" data-grain="high-protein" data-price="8.00">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                  <span>High-Protein</span>
+                  <small style="color: var(--accent-gold); font-size: 0.75rem;">+$8.00/mo</small>
+                </div>
+                <div class="card-option" data-grain="super-omega" data-price="12.00">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="currentColor"><polygon points="12 2 2 22 22 22"></polygon></svg>
+                  <span>Super Omega</span>
+                  <small style="color: var(--accent-gold); font-size: 0.75rem;">+$12.00/mo</small>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Step 3: Checkbox Option Grid -->
+            <div class="control-group" style="margin-bottom: 0;">
+              <span class="control-label">Step 3: Botanical & Supplement Boosters</span>
+              <div class="checkbox-selectors">
+                <!-- Checkbox 1 -->
+                <div class="checkbox-option" data-addon="botanicals" data-price="10.00">
+                  <div class="checkbox-info">
+                    <div class="checkbox-custom"></div>
+                    <span class="checkbox-label">Premium Nesting Botanicals (Lavender & Calendula)</span>
+                  </div>
+                  <span class="checkbox-price">+$10.00</span>
+                </div>
+                <!-- Checkbox 2 -->
+                <div class="checkbox-option" data-addon="mealworms" data-price="12.00">
+                  <div class="checkbox-info">
+                    <div class="checkbox-custom"></div>
+                    <span class="checkbox-label">Black Soldier Fly Larvae (Mealworm Protein)</span>
+                  </div>
+                  <span class="checkbox-price">+$12.00</span>
+                </div>
+                <!-- Checkbox 3 -->
+                <div class="checkbox-option" data-addon="shells" data-price="6.00">
+                  <div class="checkbox-info">
+                    <div class="checkbox-custom"></div>
+                    <span class="checkbox-label">Organic Calcium Sea Oyster Shells</span>
+                  </div>
+                  <span class="checkbox-price">+$6.00</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          
+          <!-- Column 2: Order Summary Pane -->
+          <div class="builder-summary-pane">
+            <div class="summary-card">
+              <div class="summary-header">
+                <h3>Homestead Box Summary</h3>
+                <small style="opacity: 0.7;">Monthly Subscription Plan</small>
+              </div>
+              
+              <ul class="summary-list" id="summaryList">
+                <!-- Javascript will inject list items here -->
+              </ul>
+              
+              <div class="summary-total">
+                <span>Monthly Price</span>
+                <span id="builderTotalPrice">$39.00</span>
+              </div>
+            </div>
+            
+            <button class="btn btn-builder-order" id="addBuilderToCart">Add Custom Box to Cart</button>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Warrnambool Heritage Story Section -->
+  <section class="section" id="heritage" style="background-color: white; border-top: 1px solid rgba(44, 74, 62, 0.05); border-bottom: 1px solid rgba(44, 74, 62, 0.05);">
+    <div class="container">
+      <div class="heritage-grid">
+        
+        <div class="heritage-content">
+          <span class="section-subtitle">Real Heritage. Certified Quality.</span>
+          <h2>Spun out of Bade Ness Rural</h2>
+          <p>Since 2010, Bade Ness Rural has stood on Raglan Parade as the premier agrarian hub of South West Victoria. For generations, local dairy operators, wool producers, and sheep farmers have trusted us for premium raw ingredients, agronomic sciences, and animal health supplies.</p>
+          <p><strong>Ness & Co. Homestead</strong> is our D2C division. We have taken the same premium-grade, expert-approved feed grains, organic botanical remedies, and high-potency Otway elixirs used by commercial farms, and packaged them in sustainable, direct-to-door sizing. The gold-standard care your backyard garden and laying flock deserve.</p>
+          
+          <div class="badge-row">
+            <div class="badge-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <span>CRT Quality Certified</span>
+            </div>
+            <div class="badge-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <span>100% Sourced Locally</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="heritage-visuals">
+          <img src="assets/gourmet_hen_box.png" alt="Local farming grains" class="heritage-img">
+          <img src="assets/hero_homestead.png" alt="Warrnambool regional countryside" class="heritage-img">
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- E-Commerce Slide-out Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Homestead Cart</h2>
+      <button class="btn-close-cart" id="cartCloseBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    
+    <!-- Cart Items -->
+    <div class="cart-items-container" id="cartItemsList">
+      <!-- Injected dynamically by app.js -->
+      <div class="empty-cart-message">
+        <p>Your cart is empty.</p>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.7;">Explore our flagship care or flock customizer to get started.</p>
+      </div>
+    </div>
+
+    <!-- Cold-Chain Delivery vs local Warehouse Pickup Selector -->
+    <div class="shipping-toggle-container">
+      <span class="control-label" style="font-size: 0.75rem; margin-bottom: 0.6rem;">Fulfillment & Transport Mode</span>
+      <div class="shipping-toggle">
+        <button class="shipping-btn active" id="shipDelivery" onclick="app.setShippingMode('delivery')">
+          Nationwide Express
+          <span>Carbon-neutral cold-chain courier</span>
+        </button>
+        <button class="shipping-btn" id="shipPickup" onclick="app.setShippingMode('pickup')">
+          Local Warrnambool Pickup
+          <span>Free at Raglan Parade store</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cart Totals & Checkout -->
+    <div class="cart-footer">
+      <div class="cart-footer-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-footer-row">
+        <span>Fulfillment Shipping & Handling</span>
+        <span id="cartShipping">$12.00</span>
+      </div>
+      <div class="cart-footer-row grand-total">
+        <span>Total Price</span>
+        <span id="cartGrandTotal">$0.00</span>
+      </div>
+      <button class="btn btn-checkout" id="checkoutBtn">Order & Checkout</button>
+    </div>
+  </div>
+
+  <!-- Checkout Success Modal -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="success-modal">
+      <div class="success-icon-container">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+      </div>
+      <h3>Order Placed Successfully</h3>
+      <p>Thank you for shopping with Ness & Co. Homestead. We have sent a confirmation email with tracking details. Your organic homestead ingredients are being hand-packaged at our Warrnambool farm warehouse.</p>
+      <button class="btn" style="width: 100%;" id="successCloseBtn">Continue Homesteading</button>
+    </div>
+  </div>
+
+  <!-- Footers -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <a href="#" class="logo" style="text-decoration: none; margin-bottom: 1rem;">
+          <h1 style="color: white;">NESS & CO.</h1>
+          <span style="color: var(--accent-gold);">HOMESTEAD</span>
+        </a>
+        <p>Premium farm-to-gate organic poultry nutrition and soil biological wellness. Powered by CRT and Bade Ness Rural, proudly supplying rural Victoria since 2010.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul class="footer-links">
+          <li><a href="#catalog">The Gourmet Hen Box</a></li>
+          <li><a href="#catalog">Nesting Herbs Blend</a></li>
+          <li><a href="#catalog">Soil Kelp Reviver</a></li>
+          <li><a href="#builder">Flock Customizer Box</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bade Ness Rural</h4>
+        <ul class="footer-links">
+          <li><a href="https://badenessrural.com.au/" target="_blank">CRT Store Site</a></li>
+          <li><a href="#heritage">Local Sourcing</a></li>
+          <li><a href="#">Warrnambool Warehouse</a></li>
+          <li><a href="#">Agronomy Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact & Location</h4>
+        <ul class="footer-links">
+          <li style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 0.5rem;">
+            1048 Raglan Parade,<br>Warrnambool VIC 3280
+          </li>
+          <li style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 0.5rem;">
+            P: (03) 5562 9423
+          </li>
+          <li style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">
+            E: homestead@badeness.com.au
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Ness & Co. Homestead. A subsidiary of Bade Ness Rural Pty Ltd. All rights reserved.</p>
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
